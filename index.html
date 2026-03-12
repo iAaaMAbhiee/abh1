@@ -1,46 +1,115 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Git Merge Practice</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Git Branching & Merging Lab</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+function startLab(){
+    alert("Welcome to the Git Practice Lab! 🚀\nStart by creating a branch and experimenting with merges.");
+}
+
+function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+</script>
+
 </head>
 
 <body>
 
 <header>
-    <h1>Git Branching and Merging Lab</h1>
+<div class="container">
+<h1>🚀 Git Branching & Merging Lab</h1>
+<p>Master collaboration and version control with real Git workflows.</p>
+</div>
 </header>
 
 <nav>
-    <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Services</a></li>
-        <li><a href="#">Contact</a></li>
-    </ul>
+<ul>
+<li><a onclick="scrollToSection('home')">Home</a></li>
+<li><a onclick="scrollToSection('features')">Labs</a></li>
+<li><a onclick="scrollToSection('resources')">Resources</a></li>
+<li><a onclick="scrollToSection('contact')">Contact</a></li>
+</ul>
 </nav>
 
-<section class="content">
-    <h2>Welcome</h2>
-    <p>This webpage is used for practicing Git branching and merging.</p>
+<section class="hero" id="home">
+<div class="hero-content">
+<h2>Learn Git the Practical Way</h2>
+<p>Practice branching, merging, and resolving conflicts through hands-on exercises.</p>
+<button onclick="startLab()">Start Practice</button>
+</div>
 </section>
 
-<section class="features">
-    <h2>Features</h2>
+<section class="content">
+<h2>Welcome to the Lab</h2>
+<p>
+This interactive webpage helps students understand how Git branches work,
+how teams collaborate, and how merge conflicts are resolved in real projects.
+</p>
+</section>
 
-    <div class="box">
-        <h3>Feature One</h3>
-        <p>Students will modify this section.</p>
-    </div>
+<section class="features" id="features">
 
-    <div class="box">
-        <h3>Feature Two</h3>
-        <p>Students will modify CSS styles here.</p>
-    </div>
+<h2>Key Learning Areas</h2>
+
+<div class="feature-grid">
+
+<div class="box">
+<h3>🌿 Branching</h3>
+<p>Create and manage branches to work on features independently without affecting the main project.</p>
+</div>
+
+<div class="box">
+<h3>🔀 Merging</h3>
+<p>Combine changes from different branches and understand how Git integrates multiple contributions.</p>
+</div>
+
+<div class="box">
+<h3>⚡ Conflict Resolution</h3>
+<p>Learn how to identify and resolve merge conflicts like a real development team.</p>
+</div>
+
+</div>
+</section>
+
+<section class="resources" id="resources">
+
+<h2>Useful Git Commands</h2>
+
+<div class="commands">
+
+<div class="cmd">git branch</div>
+<div class="cmd">git checkout -b feature</div>
+<div class="cmd">git merge main</div>
+<div class="cmd">git pull origin main</div>
+<div class="cmd">git push origin branch</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready to Improve Your Git Skills?</h2>
+<p>Start experimenting with branches and merges now.</p>
+<button onclick="startLab()">Begin Lab</button>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+<p>Email: gitlearning@example.com</p>
+<p>Follow us for more developer labs.</p>
 
 </section>
 
 <footer>
-    <p>Git Lab Practice</p>
+<p>© 2026 Git Learning Lab | Practice Makes Perfect</p>
 </footer>
 
 </body>
